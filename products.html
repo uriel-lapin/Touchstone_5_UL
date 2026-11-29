@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="North Star Bakery -- Products">
+	<title>Products</title>
+	<link rel="icon" type="image/png" href="Assets/Images/bakery-logo_c.png">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+	<img src="Assets/Images/bakery-logo_c.png" alt="Our creative and original logo" width="250">
+	<p class="tagline"> Freshly Baked Daily with a Slice of Home </p>
+	<p class="since"> Since 1992 </p>
+</header>
+
+<nav>
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="about.html">About</a></li>
+		<li class="nav-dropdown" id="products-dropdown">
+			<button type="button" id="products-menu-button" class="dropdown-toggle active" aria-expanded="false">Products</button>
+			<ul class="dropdown-menu" id="products-menu">
+				<li><a href="products.html">Product List</a></li>
+				<li><a href="products.html#favorites">Saved Items <span id="nav-fav-count" class="fav-count">0</span></a></li>
+			</ul>
+		</li>
+		<li><a href="contact.html">Contact Us</a></li>
+	</ul>
+</nav>
+
+<section id="favorites-banner" class="favorites-banner" style="display:none">
+	<p><strong>Your saved favorites (<span id="banner-fav-count" class="fav-count">0</span>):</strong> <span id="banner-favorites-list"></span> <a href="products.html#favorites">Manage favorites</a></p>
+</section>
+
+<main>
+	<h1> Products </h1>
+
+	<section id="favorites" class="favorites-section" aria-labelledby="favorites-heading">
+		<div class="favorites-heading-row">
+			<h2 id="favorites-heading">My Saved Favorites <span id="panel-fav-count" class="fav-count">0</span></h2>
+			<button type="button" id="clear-favorites" class="clear-favorites" style="display:none">Clear all</button>
+		</div>
+		<p id="favorites-empty">You haven't saved anything yet. Use the Save buttons on the products below to build your list, and it will be waiting here the next time you visit.</p>
+		<ul id="favorites-list" class="favorites-list"></ul>
+		<p id="favorites-total-row" class="favorites-total" style="display:none">
+			<strong>Estimated total: $<span id="favorites-total">0.00</span></strong>
+			<span id="favorites-quote-note" class="quote-note" style="display:none"> - custom items are priced by quote</span>
+		</p>
+	</section>
+
+	<div class="product-grid">
+
+		<section class="product-card">
+			<h2>Artisanal Breads</h2>
+
+			<img src="Assets/Images/bakery-bread_c.png" alt="Assorted artisan sourdough loaves and seeded rounds freshly baked in our kitchen">
+
+			<p><strong>Price Range:</strong> $4.50 - $8.50</p>
+
+			<figure class="featured-item">
+				<img src="Assets/Images/bakery-signature-loaf_c.png" alt="Signature sourdough loaf with golden crust">
+				<figcaption>Our original, famous sourdough loaf, enjoyed by families for decades.</figcaption>
+			</figure>
+
+			<ul class="product-list">
+				<li><span class="product-info"><strong>Sourdough Loaf (Special Discount):</strong> <del>$8.50</del> <strong>$6.50</strong> - Naturally fermented for 24 hours with a crisp crust and chewy crumb.</span><button type="button" id="save-sourdough-loaf" class="favorite-btn" data-id="sourdough-loaf">&#9825; Save</button></li>
+				<li><span class="product-info"><strong>Rye Loaf:</strong> $7.00 - Traditional dark caraway sourdough with deep earthy flavor.</span><button type="button" id="save-rye-loaf" class="favorite-btn" data-id="rye-loaf">&#9825; Save</button></li>
+				<li><span class="product-info"><strong>French Baguette:</strong> $4.50 - Classic golden crust with an airy, tender interior.</span><button type="button" id="save-french-baguette" class="favorite-btn" data-id="french-baguette">&#9825; Save</button></li>
+			</ul>
+		</section>
+
+		<section class="product-card">
+			<h2>Fresh Pastries</h2>
+			<p>Baked fresh every day, with locally-sourced, fresh ingredients. <br>
+			Declicious breakfast treats, perfect for picking up on the way to work in the morning!</p>
+
+			<img src="Assets/Images/bakery-feature-small_c.png" alt="Freshly baked morning braided pastries and golden dessert rolls">
+
+			<p><strong>Price Range:</strong> $2.50 - $5.50</p>
+			<ul class="product-list">
+				<li><span class="product-info"><strong>Cookies (assorted) by weight: </strong> $4.00/lb</span><button type="button" id="save-cookies" class="favorite-btn" data-id="cookies">&#9825; Save</button></li>
+				<li><span class="product-info"><strong>Donuts:</strong> $2.50 (or $25/dozen)- Raspberry, Chocolate, Glazed (White or Chocolate), Creme, etc. </span><button type="button" id="save-donuts" class="favorite-btn" data-id="donuts">&#9825; Save</button></li>
+				<li><span class="product-info"><strong> Breakfast Muffins:</strong> $3.50 - Chocolate, Cranberry Blueberry, Banana-Walnut, etc. </span><button type="button" id="save-breakfast-muffins" class="favorite-btn" data-id="breakfast-muffins">&#9825; Save</button></li>
+			</ul>
+		</section>
+
+		<section class="product-card">
+			<h2>Cakes &amp; Specialty Desserts</h2>
+			<p>All of our custom cakes and specialty desserts are made to order. We provide cakes for birthdays, weddings, and other special events. Please <a href="contact.html">contact us</a> with your specifications to receive a quote.</p>
+			<p><strong>Pricing:</strong> Made to order (quote upon request)</p>
+			<ul class="product-list">
+				<li><span class="product-info"><strong>Birthday Cakes:</strong> Custom designs and flavors - Contact for quote</span><button type="button" id="save-birthday-cakes" class="favorite-btn" data-id="birthday-cakes">&#9825; Save</button></li>
+				<li><span class="product-info"><strong>Wedding Cakes:</strong> Tiered and specialty styles - Contact for quote</span><button type="button" id="save-wedding-cakes" class="favorite-btn" data-id="wedding-cakes">&#9825; Save</button></li>
+				<li><span class="product-info"><strong>Special Event Desserts:</strong> Made to order for parties and gatherings</span><button type="button" id="save-special-event-desserts" class="favorite-btn" data-id="special-event-desserts">&#9825; Save</button></li>
+			</ul>
+		</section>
+
+	</div>
+
+	<section class="order-info">
+		<h2>Ordering &amp; Pre-Order Information</h2>
+		<p>Specialty loaves and event orders can be reserved up to one week in advance. Submit your request through our Contact Us form or speak with our team at the counter. No online checkout required.</p>
+	</section>
+
+</main>
+
+<footer>
+	<p>&copy; 2026 North Star Bakery</p>
+</footer>
+
+</body>
+</html>

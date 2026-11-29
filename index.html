@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="North Star Bakery -- Homepage">
+	<title>North Star Bakery</title>
+	<link rel="icon" type="image/png" href="Assets/Images/bakery-logo_c.png">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>	
+<body>
+
+<header>
+	<img src="Assets/Images/bakery-logo_c.png" alt="Our creative and original logo" width="250">
+	<h1> <strong> Welcome to North Star Bakery! </strong> </h1>
+	<h2> A Family-Owned Bakery, with a slice of Home </h2>
+	<p class="since"> Since 1992 </p>
+</header>
+
+<nav>
+	<ul>
+		<li><a href="index.html" class="active">Home</a></li>
+		<li><a href="about.html">About</a></li>
+		<li class="nav-dropdown" id="products-dropdown">
+			<button type="button" id="products-menu-button" class="dropdown-toggle" aria-expanded="false">Products</button>
+			<ul class="dropdown-menu" id="products-menu">
+				<li><a href="products.html">Product List</a></li>
+				<li><a href="products.html#favorites">Saved Items <span id="nav-fav-count" class="fav-count">0</span></a></li>
+			</ul>
+		</li>
+		<li><a href="contact.html">Contact Us</a></li>
+	</ul>
+</nav>
+
+<section id="favorites-banner" class="favorites-banner" style="display:none">
+	<p><strong>Your saved favorites (<span id="banner-fav-count" class="fav-count">0</span>):</strong> <span id="banner-favorites-list"></span> <a href="products.html#favorites">Manage favorites</a></p>
+</section>
+
+<main>
+
+	<section>
+		<h2>Our Background</h2>
+		<audio controls>
+			<source src="Assets/Sounds/bakery-welcome_c.mp3" type="audio/mpeg">
+			Your browser does not support the audio element. Audio welcome message from North Star Bakery.
+		</audio>
+	</section>
+
+	<section>
+		<h2>Our History</h2>
+		<p>What began as a John North's baking hobby in the summer of 1992 quickly turned into a thriving business as .<br>
+		word spread across the community. Starting with a single variety of sourdough bread, over the years <br>
+		our expertise has expanded to include varieties of breads, pastries, cakes and sweets. <br>
+		Today, our products are famous and shipped to markets fresh, state-wide every morning<br>
+		Still owned and operated by John and his 2 daughters, the business continues to thrive<br>
+		We are proud to serve the community, and hope to continue to serve to community for decades to come.</p>
+	</section>
+	<section class="featured-showcase">
+		<h2>This Week's Featured Item</h2>
+
+		<picture>
+			<img src="Assets/Images/bakery-signature-loaf_c.png" alt="Artisanal, hand-made sourdough bread" title="Our acclaimed, artisinal sourdough bread" width="500">
+		</picture>
+	</section>
+
+	<section>
+		<h2>Hours &amp; Location</h2>
+		<address>
+			<strong>North Star Bakery</strong><br>
+			272 Place Street<br>
+			Cityville NY, 00000-0000
+		</address>
+		<ul class="hours-list">
+			<li>Mon-Sat: 6:30 am to 8:00 pm</li>
+			<li>Sun: 11:00 am to 4:00 pm</li>
+		</ul>
+	</section>
+
+</main>
+
+<footer>
+	<p>&copy; 2026 North Star Bakery</p>
+</footer>
+
+</body>	
+</html>

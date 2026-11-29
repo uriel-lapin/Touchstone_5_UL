@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="North Star Bakery -- About Us">
+	<title>North Star Bakery - About Us</title>
+	<link rel="icon" type="image/png" href="Assets/Images/bakery-logo_c.png">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+	<img src="Assets/Images/bakery-logo_c.png" alt="Our creative and original logo" width="250">
+	<p class="tagline"> Freshly Baked Daily with a Slice of Home </p>
+	<p class="since"> Since 1992 </p>
+</header>
+
+<nav>
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="about.html" class="active">About</a></li>
+		<li class="nav-dropdown" id="products-dropdown">
+			<button type="button" id="products-menu-button" class="dropdown-toggle" aria-expanded="false">Products</button>
+			<ul class="dropdown-menu" id="products-menu">
+				<li><a href="products.html">Product List</a></li>
+				<li><a href="products.html#favorites">Saved Items <span id="nav-fav-count" class="fav-count">0</span></a></li>
+			</ul>
+		</li>
+		<li><a href="contact.html">Contact Us</a></li>
+	</ul>
+</nav>
+
+<section id="favorites-banner" class="favorites-banner" style="display:none">
+	<p><strong>Your saved favorites (<span id="banner-fav-count" class="fav-count">0</span>):</strong> <span id="banner-favorites-list"></span> <a href="products.html#favorites">Manage favorites</a></p>
+</section>
+
+<main>
+	<h1> About Us </h1>
+
+	<section>
+		<h2>Story of the Bakery</h2>
+		<!-- AI-Generated placeholder text -->
+		<p>Founded in 1992 by John North, North Star Bakery began as a small family project dedicated to traditional European baking techniques. Over three decades later, John and his two daughters continue to craft fresh, honest sourdough breads and pastries every single morning with genuine care for our neighbors.</p>
+		
+		<video controls width="500">
+			<source src="Assets/Videos/bakery-behind-scenes_c.mp4" type="video/mp4">
+			Your browser does not support the video element. Behind-the-scenes video showing our bakers preparing fresh dough and baking in the kitchen.
+		</video>
+	</section>
+
+	<section>
+		<h2>Sourcing Philosophy</h2>
+		<!-- AI-Generated placeholder text -->
+		<p>We believe that uncompromised taste starts at the source. We partner directly with regional grain growers and family farms to bring wholesome, sustainable ingredients straight to your table.</p>
+		<!-- AI-Generated placeholder text -->
+		<ul class="feature-list">
+			<li><strong>Local Grains:</strong> Milled from certified organic whole grains grown by regional family farms.</li>
+			<li><strong>Farm-Fresh Dairy:</strong> Fresh whole milk, cultured butter, and pure cream from pasture-raised cows.</li>
+			<li><strong>Natural Fermentation:</strong> Slow 24-hour sourdough fermentation using wild yeast cultures with zero artificial additives.</li>
+		</ul>
+	</section>
+
+	<section>
+		<h2>Staff Highlights</h2>
+		<p>Our family team is passionate about baking, and is hard at work every morning before sunrise. <br>
+		to ensure all your bakery-related needs are fulfilled.</p>
+		<ul class="feature-list">
+			<li><strong>John North (Founder):</strong> Manages contracts, supply chain and financials. Assists around the bakery in whatever capacity he can.</li>
+			<li><strong>Sarah North (Baking &amp; Administration):</strong> In charge of baking, menus and kitchen-administration.</li>
+			<li><strong>Rachel North (Baking &amp; Customer Service):</strong> Manages customer service relations and counter-service.</li>
+		</ul>
+	</section>
+
+</main>
+
+<footer>
+	<p>&copy; 2026 North Star Bakery</p>
+</footer>
+
+</body>
+</html>

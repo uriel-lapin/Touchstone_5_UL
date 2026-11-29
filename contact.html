@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="North Star Bakery -- Contact Us">
+	<title>Contact Us</title>
+	<link rel="icon" type="image/png" href="Assets/Images/bakery-logo_c.png">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+	<img src="Assets/Images/bakery-logo_c.png" alt="Our creative and original logo" width="250">
+	<p class="tagline"> Freshly Baked Daily with a Slice of Home </p>
+	<p class="since"> Since 1992 </p>
+</header>
+
+<nav>
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="about.html">About</a></li>
+		<li class="nav-dropdown" id="products-dropdown">
+			<button type="button" id="products-menu-button" class="dropdown-toggle" aria-expanded="false">Products</button>
+			<ul class="dropdown-menu" id="products-menu">
+				<li><a href="products.html">Product List</a></li>
+				<li><a href="products.html#favorites">Saved Items <span id="nav-fav-count" class="fav-count">0</span></a></li>
+			</ul>
+		</li>
+		<li><a href="contact.html" class="active">Contact Us</a></li>
+	</ul>
+</nav>
+
+<section id="favorites-banner" class="favorites-banner" style="display:none">
+	<p><strong>Your saved favorites (<span id="banner-fav-count" class="fav-count">0</span>):</strong> <span id="banner-favorites-list"></span> <a href="products.html#favorites">Manage favorites</a></p>
+</section>
+
+<main>
+	<h1> Contact Us </h1>
+
+	<div class="contact-layout">
+
+		<section class="contact-form-section">
+			<form id="contact-form" novalidate>
+				<fieldset>
+					<legend>Contact Info</legend>
+
+					<label for="name">Name:</label><br>
+					<input type="text" id="name" name="name" required aria-describedby="name-error">
+					<span class="field-error" id="name-error" aria-live="polite"></span><br><br>
+
+					<label for="email">Email:</label><br>
+					<input type="email" id="email" name="email" required aria-describedby="email-error">
+					<span class="field-error" id="email-error" aria-live="polite"></span><br><br>
+
+					<label>Order Details</label>
+
+					<label>Request Type:</label><br>
+					<input type="radio" id="pre-order" name="request-type" value="pre-order" required>
+					<label for="pre-order">Pre-order</label><br>
+					<input type="radio" id="question" name="request-type" value="question">
+					<label for="question">General Question</label>
+					<span class="field-error" id="request-type-error" aria-live="polite"></span><br><br>
+
+					<label for="pickup-date">Pickup Date:</label><br>
+					<input type="date" id="pickup-date" name="pickup-date" required aria-describedby="pickup-date-error">
+					<span class="field-error" id="pickup-date-error" aria-live="polite"></span><br><br>
+
+					<label for="details">Item Details:</label><br>
+					<textarea id="details" name="details" rows="4" cols="80" required aria-describedby="details-error"></textarea>
+					<span class="field-error" id="details-error" aria-live="polite"></span><br><br>
+
+					<label for="allergies">Allergy Notes:</label><br>
+					<textarea id="allergies" name="allergies" rows="4" cols="80"></textarea><br><br>
+				</fieldset>
+
+				<br>
+				<input type="submit" value="Submit">
+			</form>
+			<p id="form-success" class="form-success" role="status" style="display:none">Thank you! Your request has been noted. We will be in touch during business hours to confirm the details.</p>
+		</section>
+
+		<section class="contact-location-section">
+			<h2>Location &amp; Hours</h2>
+			<img src="Assets/Images/bakery-storefront_c.png" alt="North Star Bakery welcoming storefront with street-level entrance and display windows" width="500">
+			<address>
+				<strong>North Star Bakery</strong><br>
+				272 Place Street<br>
+				Cityville NY, 00000-0000<br>
+				You can also reach us by Email or Phone during operating hours<br>
+				Email us here:
+				<a href="mailto:exampleaddress@example.com">exampleaddress@example.com</a><br>
+				Or call us at:
+				<a href="tel:+11111111111">(111) 111-1111</a>
+			</address>
+			<h3>Store Hours</h3>
+			<ul class="hours-list">
+				<li>Mon-Sat: 6:30 am to 8:00 pm</li>
+				<li>Sun: 11:00 am to 4:00 pm</li>
+			</ul>
+		</section>
+
+	</div>
+
+</main>
+
+<footer>
+	<p>&copy; 2026 North Star Bakery</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,673 @@
+/* Stylesheet for North Star Bakery: 
+   Colorr: Dark brown (#3D2B1F), brick-orange (#B85D38), cream (#FFF8F0), wshite (#FFFFFF).
+   Fonts: Trebuchet MS for headings, Arial for body text */
+
+/*Universal box-sizing using standard border-box for consistency */
+* {
+    box-sizing: border-box;
+}
+
+/*Selecting background color, fond color, font types. */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8F0;
+    color: #3D2B1F;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* All headers are given the brown Trebuchet font  */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #3D2B1F;
+}
+
+/*Size and margin for Priamry ?Heading. */
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Size and margin for secondary heading */
+h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+/* Size and margins for tertiary heading */
+h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+/* Size and margin for typical paragraph text */
+p {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* HyperLink color */
+a {
+    color: #B85D38;
+}
+
+/* Strikethrough line text color */
+del {
+    color: #3D2B1F;
+    margin-right: 6px;
+}
+
+/* Centering, padding and border for header section*/
+header {
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 2px solid #B85D38;
+}
+
+/* Logo location, dimensions nad centering */
+header img {
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Header branding text (paragraphs keep headings for content only) */
+header .tagline {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    color: #3D2B1F;
+    margin-bottom: 8px;
+}
+
+header .since {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #B85D38;
+    margin: 4px 0 0 0;
+}
+
+/* Navigation container padding and border */
+nav {
+    padding: 15px 10px;
+    border-bottom: 1px solid #B85D38;
+}
+
+/* Reset navigation list margins, padding and centering */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Spacing between vertical navigation items */
+nav li {
+    margin: 8px 0;
+}
+
+/* Navigation link font, color, and padding */
+nav a {
+    color: #3D2B1F;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    display: inline-block;
+}
+
+/* Hover and active page indicator border */
+nav a:hover,
+nav a.active {
+    border-bottom: 2px solid #B85D38;
+    color: #B85D38;
+}
+
+/* Main content width and centering */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 15px;
+}
+
+/* Section margins, padding and bottom border */
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #B85D38;
+}
+
+/* Product card background, border and padding */
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #B85D38;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Spacing under product card images */
+.product-card img {
+    margin-bottom: 12px;
+}
+
+/* Featured item card styling and centering */
+.featured-item {
+    background-color: #FFF8F0;
+    border: 1px solid #B85D38;
+    padding: 10px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* Featured item image size and centering */
+.featured-item img {
+    max-width: 280px;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Product list spacing and reset */
+.product-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+/* Product list item padding and dashed border */
+.product-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #B85D38;
+}
+
+/* Remove bottom border on last list item */
+.product-list li:last-child {
+    border-bottom: none;
+}
+
+/* Order info card and accent border */
+.order-info {
+    background-color: #ffffff;
+    border-left: 4px solid #B85D38;
+    padding: 15px 20px;
+    margin-top: 20px;
+}
+
+/* Featured showcase container on homepage */
+.featured-showcase {
+    background-color: #ffffff;
+    border: 1px solid #B85D38;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Center homepage featured picture */
+.featured-showcase picture img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Hours list reset and width */
+.hours-list {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+}
+
+/* Hours list item dashed divider */
+.hours-list li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #B85D38;
+}
+
+/* Remove border on last hours item */
+.hours-list li:last-child {
+    border-bottom: none;
+}
+
+/* Feature list reset */
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Feature list item cards with accent stripe */
+.feature-list li {
+    background-color: #ffffff;
+    border: 1px solid #B85D38;
+    border-left: 3px solid #B85D38;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+}
+
+/* Responsive media constraints */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Figure spacing */
+figure {
+    margin: 15px 0;
+    padding: 0;
+}
+
+/* Caption font style and spacing */
+figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: #3D2B1F;
+    margin-top: 5px;
+}
+
+/* Audio player width and centering */
+audio {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Video player width and centering */
+video {
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+}
+
+/* Form top spacing */
+form {
+    margin-top: 15px;
+}
+
+/* Fieldset border and padding */
+fieldset {
+    border: 1px solid #B85D38;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Legend font and color */
+legend {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: #B85D38;
+    padding: 0 5px;
+}
+
+/* Form input sizing, borders and padding */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid #B85D38;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* Radio button margin */
+input[type="radio"] {
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+/* Spacing after radio labels */
+input[type="radio"] + label {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* Submit button colors, padding and cursor */
+input[type="submit"] {
+    background-color: #B85D38;
+    color: #FFF8F0;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Submit button hover color */
+input[type="submit"]:hover {
+    background-color: #3D2B1F;
+}
+
+/* Location section card styling */
+.contact-location-section {
+    background-color: #ffffff;
+    border: 1px solid #B85D38;
+    padding: 20px;
+}
+
+/* Spacing under storefront image */
+.contact-location-section img {
+    margin-bottom: 15px;
+}
+
+/* Normal font style and line height for address */
+address {
+    font-style: normal;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Footer centering, padding and top border */
+footer {
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 2px solid #B85D38;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+/* Desktop layout adjustments for wide screens */
+@media (min-width: 768px) {
+    /* Horizontal navigation with flexbox */
+    nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /* Remove vertical list item margin */
+    nav li {
+        margin: 0;
+    }
+
+    /* Flexbox container for product cards */
+    .product-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    /* Two-column product card layout */
+    .product-grid .product-card {
+        flex: 1 1 45%;
+        margin-bottom: 0;
+    }
+
+    /* Side-by-side flexbox layout for contact page */
+    .contact-layout {
+        display: flex;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    /* Form column width on desktop */
+    .contact-form-section {
+        flex: 1 1 55%;
+        border-bottom: none;
+    }
+
+    /* Location column width on desktop */
+    .contact-location-section {
+        flex: 1 1 45%;
+        border-bottom: none;
+        margin-bottom: 0;
+    }
+}
+
+/* ------------------------------------------------------------------
+   Touchstone 4 additions: favorites feature and form validation
+------------------------------------------------------------------ */
+
+/* Count badge in the navigation and next to the favorites heading */
+.fav-count {
+    display: inline-block;
+    min-width: 20px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background-color: #B85D38;
+    color: #FFF8F0;
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+}
+
+/* Each product row holds its description and a Save button */
+.product-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.product-info {
+    flex: 1 1 auto;
+}
+
+.favorite-btn {
+    flex: 0 0 auto;
+    background-color: #FFF8F0;
+    color: #B85D38;
+    border: 1px solid #B85D38;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.favorite-btn:hover,
+.favorite-btn.is-favorite {
+    background-color: #B85D38;
+    color: #FFF8F0;
+}
+
+/* Saved-items panel */
+.favorites-section {
+    background-color: #ffffff;
+    border: 1px solid #B85D38;
+    padding: 15px 20px;
+}
+
+.favorites-heading-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.favorites-heading-row h2 {
+    margin: 0;
+}
+
+.favorites-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+.favorite-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #B85D38;
+}
+
+.favorite-item:last-child {
+    border-bottom: none;
+}
+
+.favorite-item-info small {
+    color: #3D2B1F;
+}
+
+.clear-favorites,
+.remove-favorite {
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    color: #B85D38;
+    border: 1px solid #B85D38;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clear-favorites:hover,
+.remove-favorite:hover {
+    background-color: #B85D38;
+    color: #FFF8F0;
+}
+
+/* Validation feedback on the contact form */
+.field-error {
+    display: block;
+    min-height: 1em;
+    margin-top: 4px;
+    color: #B85D38;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border: 2px solid #B85D38;
+    background-color: #FFF0E8;
+}
+
+.form-success {
+    background-color: #ffffff;
+    border-left: 4px solid #B85D38;
+    padding: 12px 15px;
+    font-weight: bold;
+}
+
+/* Stack product actions on narrow screens */
+@media (max-width: 480px) {
+    .product-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .favorite-btn {
+        align-self: flex-end;
+    }
+}
+
+/* Shared mini banner shown at the top of every page */
+.favorites-banner {
+    background-color: #3D2B1F;
+    color: #FFF8F0;
+    padding: 8px 15px;
+    text-align: center;
+    border-bottom: none;
+}
+
+.favorites-banner p {
+    margin: 0;
+}
+
+.favorites-banner a {
+    color: #FFF8F0;
+    text-decoration: underline;
+}
+
+.favorites-banner .fav-count {
+    background-color: #FFF8F0;
+    color: #3D2B1F;
+}
+
+/* Products dropdown in the navigation */
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    min-width: 170px;
+    background-color: #FFF8F0;
+    border: 1px solid #B85D38;
+    padding: 4px 0;
+    text-align: left;
+}
+
+/* The Products button opens the menu with a click (keyboard friendly) */
+.dropdown-toggle {
+    background: none;
+    border: none;
+    color: #3D2B1F;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: bold;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.dropdown-toggle:hover,
+.dropdown-toggle.active {
+    border-bottom: 2px solid #B85D38;
+    color: #B85D38;
+}
+
+.nav-dropdown.open .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    margin: 0;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 8px 12px;
+    white-space: nowrap;
+}
+
+/* On small screens the opened menu sits in the normal document flow */
+@media (max-width: 767px) {
+    .dropdown-menu {
+        position: static;
+        border: none;
+        padding: 0;
+    }
+}
+
+/* Quantity control for each saved favorite */
+.qty-control {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+}
+
+.qty-control label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 6px;
+    border: 1px solid #B85D38;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* Estimated total under the saved-items list */
+.favorites-total {
+    margin: 12px 0 0;
+    padding-top: 10px;
+    border-top: 1px dashed #B85D38;
+    text-align: right;
+}
+
+.quote-note {
+    font-size: 13px;
+    font-style: italic;
+}
